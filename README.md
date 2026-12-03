@@ -1,5 +1,7 @@
 # Dual-STNet: A Dual-Branch Spatio-Temporal Network with Explicit Feature Decoupling for Pre-stack AVA Inversion
 
+> Official implementation of the manuscript **"Dual-STNet: A Dual-Branch Spatio-Temporal Network with Explicit Feature Decoupling for Pre-stack AVA Inversion"**, submitted to *Journal of Applied Geophysics*.
+
 ## Overview
 
 Dual-STNet is a deep-learning-based seismic inversion project. Its goal is to simultaneously invert three elastic properties of the subsurface medium from pre-stack seismic data:
